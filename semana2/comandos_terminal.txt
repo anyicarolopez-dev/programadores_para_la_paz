@@ -1,0 +1,14 @@
+pwd 
+ls
+cd programadores_para_la_paz
+mkdir semana2
+touch preguntas_semana2.txt
+touch comandos_terminal.txt
+touch reflexion_semana2.txt
+nano preguntas_semana2.txt 
+nano comandos_terminal.txt 
+cat preguntas_semana2.txt
+git status
+git add .
+git commit -m "xx"
+git push 

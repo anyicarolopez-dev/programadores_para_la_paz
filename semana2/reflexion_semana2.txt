@@ -1,0 +1,3 @@
+Para un desarrollador de sotfware es fundamental aprender a utilizar la terminal ya que desde aqui crean carpetas, archivos, proyectos. La terminal es la herramienta del desarrollador, pueden ejecutar
+programas, comandos, de manera mas rapida y eficaz. Tener un buen manjeo de la terminal garantiza un buen trabajo en sus proyectos tecnologicos, es por esto que la terminal para el desarrolador es como la
+pintura para el pintor o la madera para el carpintero. 
