@@ -1,0 +1,5 @@
+Repositorio: Como su nombre lo indica es el lugar donde se guardan o habitan los archivos que tu editaste o los demas, es decir donde reposan tus carpetas, archivos o proyectos. 
+En este contexto es donde se guarda el codigo, las modificaciones o cambios de nuestros proyectos, ademas este puede ser publico en GitHub y nos permite trabajar en comunidad.
+Commit: Este termino en programación significa guardar cambios, es decir, la funcion nos permite guardar nombrando el cambio que hicimos, esto con el fin de tener un historial de cambios para que si necesitamos considerar ese cambios saber exactamente donde los hicimos y regresar a esas versiones anteriores. 
+Push: El termino significa empujar, es decir, cuando hacemos push cargamos nuestro proyecto o nuestros cambios a un repositorio publicoque se puede ubicar en GitHub, donde los repositorios son publicos e interactivos para aportar diferentes ideas, claramente si esta publico. 
+ 

@@ -1,0 +1,5 @@
+Es importante que los proyectos de software mantenga un historial de cambios mediante Git porque durante el desarrollo pueden ocurrir errores,
+modificaciones o decisiones que depsues necesitan revisarse, gracias al registro de cambios es posible recuperar versiones anteriores, 
+mantener una organizacion y control de los proyectos,tambien rescatar codigo importante y evita perder trabajo realizado que requirio de esfuerzo y tiempo. 
+A su vez, tambien es importante guardar este historial cuando es un repositiorio publico donde muchos aportan, modifican para crear un buen proyecto tecnologico.  
+ 
